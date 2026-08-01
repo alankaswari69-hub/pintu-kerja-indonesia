@@ -1,1 +1,10 @@
-export {};
+export { AuthProvider, useAuth } from './hooks/useAuth'
+export { ProtectedRoute, RoleProtectedRoute } from './components/AuthLayout'
+export { LoginPage } from './pages/LoginPage'
+export { RegisterApplicantPage } from './pages/RegisterApplicantPage'
+export { RegisterCompanyPage } from './pages/RegisterCompanyPage'
+export { ForgotPasswordPage } from './pages/ForgotPasswordPage'
+export { ResetPasswordPage } from './pages/ResetPasswordPage'
+export { VerifyEmailPage } from './pages/VerifyEmailPage'
+export { AccountPage } from './pages/AccountPage'
+export { UnauthorizedPage } from './pages/UnauthorizedPage'
